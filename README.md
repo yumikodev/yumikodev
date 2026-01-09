@@ -1,71 +1,42 @@
-# 🌺 Hola :D
+# 🚀 Edwin Jhamil Jibaja Zúñiga (Yumiko)
+### Fullstack Web Developer | Galactic Problem Solver @ NASA Space Apps 2025
 
-Soy Yumiko, un chico que le gusta el desarrollo web y que aprendió programación de forma autodidacta.
+Desarrollador apasionado por el ecosistema **TypeScript**, con experiencia liderando equipos remotos y construyendo soluciones escalables en producción. Me especializo en arquitecturas robustas con **Nest.js**, **Angular** y **PrismaORM**.
 
-- 💻 Desarrollador Web Junior
+---
 
-# ✨ Habilidades
+## 🛠️ Stack Tecnológico
 
-Con el transcurso del tiempo, aprendí muchas tecnologías y adquirí habilidades (Algunas aún las estoy estudiando, pero las coloco porque me parecieron interesantes).
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | ![TS](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **Herramientas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white) |
 
-## Lenguajes
+---
 
-![My Skill](https://skillicons.dev/icons?i=html)
-![My Skill](https://skillicons.dev/icons?i=css)
-![My Skill](https://skillicons.dev/icons?i=sass)
-![My Skill](https://skillicons.dev/icons?i=js)
-![My Skill](https://skillicons.dev/icons?i=ts)
-![My Skill](https://skillicons.dev/icons?i=graphql)
+## 🏆 Logros y Reconocimientos
 
-## Entornos de ejecución
+* **Galactic Problem Solver** – NASA Space Apps Challenge 2025: Resolviendo desafíos globales complejos bajo presión.
+* **Liderazgo Técnico** – Mentor e instructor de equipos backend en entornos remotos.
+* **Excelencia Académica** – Reconocimientos consecutivos (2022-2025).
+* **Certificaciones** – Backend (freeCodeCamp), TypeScript (Simplilearn) y C# (Microsoft).
 
-![My Skill](https://skillicons.dev/icons?i=nodejs)
-![My Skill](https://skillicons.dev/icons?i=deno)
-![My Skill](https://skillicons.dev/icons?i=bun)
+---
 
-## Frameworks
+## 🎓 Formación y Próximos Pasos
 
-![My Skill](https://skillicons.dev/icons?i=express)
-![My Skill](https://skillicons.dev/icons?i=nest)
-![My Skill](https://skillicons.dev/icons?i=next)
-![My Skill](https://skillicons.dev/icons?i=react)
-![My Skill](https://skillicons.dev/icons?i=angular)
-![My Skill](https://skillicons.dev/icons?i=astro)
-![My Skill](https://skillicons.dev/icons?i=tailwind)
+* **Ingeniería de Software** – Universidad Tecnológica del Perú (En curso / Próximo a iniciar 2026). 
+* **Especialización en Marketing Digital** – SENATI: Enfoque en analítica y SEO.
 
-## Bases de datos & ORMs
+---
 
-![My Skill](https://skillicons.dev/icons?i=prisma)
-![My Skill](https://skillicons.dev/icons?i=mongo)
+## 📬 Conectemos
 
-## Otros
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edjjz/)
+[![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/edwinjibaja)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ejibajazuniga@gmail.com)
 
-![My Skill](https://skillicons.dev/icons?i=git)
-![My Skill](https://skillicons.dev/icons?i=github)
-
-# 🍂 Proyectos
-
-Durante mi práctica he creado varios proyectos, algunos de los cuales abandoné y otros que sigo desarrollando. Algunos de ellos son:
-
-- [ToDo App](https://github.com/Yumiko0828/todo-app) -> Una aplicación de Tareas escrita en JavaScript usando Nodejs, Express, Vite + React, MongoDB y Socket.io.
-- [Yutil.js](https://www.npmjs.com/package/yutil.js) -> Un paquete de npm escrito en TypeScript donde reutilizo funciones que he llegado a usar seguido.
-
-# 💡 Redes
-
-Mayormente uso un alias en internet para evitar usar mi nombre real (esto no será para siempre).
-
-[![My Skills](https://skillicons.dev/icons?i=twitter&theme=dark)](https://twitter.com/Yumiko0828_)
-[![My Skills](https://skillicons.dev/icons?i=instagram&theme=dark)](https://www.instagram.com/yumiko0828_)
-[![My Skills](https://skillicons.dev/icons?i=discord&theme=dark)](https://discord.com/users/752918867273187378)
-[![My Skills](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://www.npmjs.com/~yumiko0828)
-[![My Skills](https://skillicons.dev/icons?i=replit&theme=dark)](https://replit.com/@Yumiko0828)
-
-# 📚 Estado de Github
-
-![Yasu Yumiko Status](https://github-readme-stats.vercel.app/api?username=yumikodev&show_icons=true&theme=radical)
-
-# 🌱 Gracias
-
-Eso es todo! supongo...
-
-- [💻 Sitio Web](https://yumikodev.vercel.app/)
+---
+*“Me apasiona resolver problemas complejos con código limpio y eficiente.”*
