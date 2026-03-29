@@ -27,7 +27,6 @@ Desarrollador apasionado por el ecosistema **TypeScript**, con experiencia lider
 
 ## 🎓 Formación y Próximos Pasos
 
-* **Ingeniería de Software** – Universidad Tecnológica del Perú (En curso / Próximo a iniciar 2026). 
 * **Especialización en Marketing Digital** – SENATI: Enfoque en analítica y SEO.
 
 ---
