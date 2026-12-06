@@ -1,41 +1,104 @@
-# 🚀 Edwin Jhamil Jibaja Zúñiga (Yumiko)
-### Fullstack Web Developer | Galactic Problem Solver @ NASA Space Apps 2025
+<div align="center">
 
-Desarrollador apasionado por el ecosistema **TypeScript**, con experiencia liderando equipos remotos y construyendo soluciones escalables en producción. Me especializo en arquitecturas robustas con **Nest.js**, **Angular** y **PrismaORM**.
+# 🚀 Edwin Jhamil Jibaja Zúñiga `// Yumiko`
 
----
+### Fullstack Web Developer • TypeScript Ecosystem • NASA Space Apps 2025 Participant
 
-## 🛠️ Stack Tecnológico
-
-| Categoría | Tecnologías |
-| :--- | :--- |
-| **Lenguajes** | ![TS](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Herramientas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white) |
-
----
-
-## 🏆 Logros y Reconocimientos
-
-* **Galactic Problem Solver** – NASA Space Apps Challenge 2025: Resolviendo desafíos globales complejos bajo presión.
-* **Liderazgo Técnico** – Mentor e instructor de equipos backend en entornos remotos.
-* **Excelencia Académica** – Reconocimientos consecutivos (2022-2025).
-* **Certificaciones** – Backend (freeCodeCamp), TypeScript (Simplilearn) y C# (Microsoft).
-
----
-
-## 🎓 Formación y Próximos Pasos
-
-* **Especialización en Marketing Digital** – SENATI: Enfoque en analítica y SEO.
-
----
-
-## 📬 Conectemos
-
+[![Portfolio](https://img.shields.io/badge/edwinjibaja.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://edwinjibaja.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edjjz/)
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/edwinjibaja)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ejibajazuniga@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@edwinjibaja.dev)
+
+</div>
 
 ---
-*“Me apasiona resolver problemas complejos con código limpio y eficiente.”*
+
+### 👨‍💻 Sobre mí
+
+Desarrollador Fullstack autodidacta especializado en el ecosistema **TypeScript**, con experiencia liderando equipos remotos y llevando arquitecturas escalables a producción con **NestJS**, **Angular** y **PrismaORM**. Me enfoco en escribir código limpio, tipado y mantenible, combinando criterio técnico con buena experiencia de usuario.
+
+🌐 **Portafolio y proyectos:** [https://edwinjibaja.dev](https://edwinjibaja.dev)
+
+```typescript
+interface DeveloperProfile {
+  name: string;
+  alias: string;
+  website: string;
+  role: string;
+  coreStack: string[];
+  community: string;
+  currentlyLearning: string;
+  afkMode: string[];
+}
+
+const yumiko: DeveloperProfile = {
+  name: "Edwin Jhamil Jibaja Zúñiga",
+  alias: "Yumiko",
+  website: "https://edwinjibaja.dev",
+  role: "Fullstack Web Developer & Backend Mentor",
+  coreStack: [
+    "TypeScript",
+    "NestJS",
+    "Angular",
+    "PrismaORM",
+    "Node.js",
+    "Next.js",
+  ],
+  community:
+    "NASA Space Apps Challenge 2025 Participant (Galactic Problem Solver)",
+  currentlyLearning: "Analítica Web, SEO Técnico & Marketing Digital @ SENATI",
+  afkMode: ["☕ Café", "🍥 Anime", "🎮 Gaming"],
+};
+```
+
+---
+
+### 🛠️ Stack Tecnológico
+
+| Categoría                 | Tecnologías                                                                                                            |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Lenguajes**             | ![Skill Icons](https://skills.syvixor.com/api/icons?i=typescript,javascript,csharp&perline=12&radius=40)               |
+| **Backend & ORM**         | ![Skill Icons](https://skills.syvixor.com/api/icons?i=nestjs,nodejs,deno,prisma,dotnet,drizzle&perline=12&radius=40)   |
+| **Frontend & UI**         | ![Skill Icons](https://skills.syvixor.com/api/icons?i=nextjs,angularjs,astro,tailwindcss,reactjs&perline=12&radius=40) |
+| **Herramientas & DevOps** | ![Skill Icons](https://skills.syvixor.com/api/icons?i=docker,socketio,git,insomnia,githubcopilot&perline=12&radius=40) |
+
+- **Lenguajes:** TypeScript, JavaScript (ES6+), C#
+- **Backend & Tiempo Real:** Node.js, NestJS, PrismaORM, Deno, Socket.io
+- **Frontend & Estilos:** Angular, React, Next.js, Tailwind CSS
+- **Infraestructura & Control de Versiones:** Docker, Git
+
+---
+
+### 🧩 Lo que hago
+
+- **⚙️ Arquitectura Backend Escalable:** Diseño de APIs RESTful y comunicación bidireccional en tiempo real (`Socket.io`) con **NestJS**, **Node.js** y **Deno**, integrando bases de datos relacionales mediante **PrismaORM**.
+- **🎨 Aplicaciones Web Modernas:** Desarrollo de interfaces dinámicas y aplicaciones SPA/SSR con **Angular**, **React**, **Next.js** y **Tailwind CSS**.
+- **🧭 Liderazgo Técnico y Mentoría:** Guía e instrucción de equipos backend en modalidad remota, revisión de código (_code reviews_) y estandarización de buenas prácticas con **Git** y **Docker**.
+
+---
+
+### 🚀 Experiencia, Participaciones y Reconocimientos
+
+- **🌍 Participante – NASA Space Apps Challenge 2025 _(Galactic Problem Solver)_:** Participación en equipo resolviendo desafíos globales de ciencia y tecnología bajo plazos intensivos.
+- **👨‍🏫 Liderazgo Técnico & Mentoría:** Mentor e instructor de equipos backend en entornos remotos, acompañando el desarrollo técnico de otros programadores.
+- **🏅 Excelencia Académica (2022 – 2025):** Reconocimientos consecutivos por alto rendimiento académico.
+
+---
+
+### 🎓 Formación y Certificaciones
+
+| Tipo              | Programa / Certificación             | Institución                      |
+| ----------------- | ------------------------------------ | -------------------------------- |
+| **Curso**         | Especialización en Marketing Digital | **SENATI**                       |
+| **Certificación** | Back End Development and APIs        | **freeCodeCamp**                 |
+| **Certificación** | TypeScript                           | **Simplilearn**                  |
+| **Certificación** | C#                                   | **freeCodeCamp** & **Microsoft** |
+
+---
+
+### 📬 Conectemos
+
+- 🌐 **Web / Portafolio:** [edwinjibaja.dev](https://edwinjibaja.dev)
+- 💼 **LinkedIn:** [linkedin.com/in/edjjz](https://www.linkedin.com/in/edjjz/)
+- 🔗 **Todos mis enlaces:** [linktr.ee/edwinjibaja](https://linktr.ee/edwinjibaja)
+- 📧 **Correo:** [contacto@edwinjibaja.dev](mailto:contacto@edwinjibaja.dev)
