@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Edwin Jhamil Jibaja Zúñiga `// Yumiko`
+# 🚀 Edwin Jhamil Jibaja Zúñiga
 
 ### Fullstack Web Developer • TypeScript Ecosystem • NASA Space Apps 2025 Participant
 
@@ -20,35 +20,12 @@ Desarrollador Fullstack autodidacta especializado en el ecosistema **TypeScript*
 🌐 **Portafolio y proyectos:** [https://edwinjibaja.dev](https://edwinjibaja.dev)
 
 ```typescript
-interface DeveloperProfile {
-  name: string;
-  alias: string;
-  website: string;
-  role: string;
-  coreStack: string[];
-  community: string;
-  currentlyLearning: string;
-  afkMode: string[];
-}
-
-const yumiko: DeveloperProfile = {
-  name: "Edwin Jhamil Jibaja Zúñiga",
-  alias: "Yumiko",
-  website: "https://edwinjibaja.dev",
-  role: "Fullstack Web Developer & Backend Mentor",
-  coreStack: [
-    "TypeScript",
-    "NestJS",
-    "Angular",
-    "PrismaORM",
-    "Node.js",
-    "Next.js",
-  ],
-  community:
-    "NASA Space Apps Challenge 2025 Participant (Galactic Problem Solver)",
-  currentlyLearning: "Analítica Web, SEO Técnico & Marketing Digital @ SENATI",
-  afkMode: ["☕ Café", "🍥 Anime", "🎮 Gaming"],
-};
+const yumiko = {
+  role: "Fullstack Developer & Backend Mentor",
+  stack: ["TypeScript", "NestJS", "Angular", "Prisma", "Next.js"],
+  learning: "¡Algo super interesante!",
+  afk: ["☕ Café", "🍥 Anime", "🎮 Gaming"],
+} as const;
 ```
 
 ---
